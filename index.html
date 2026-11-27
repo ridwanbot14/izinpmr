@@ -6,8 +6,6 @@
     <title>Formulir Surat Izin Ekstrakurikuler PMR</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- EmailJS SDK untuk pengiriman email otomatis langsung dari browser -->
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <!-- Google Fonts: Inter & Times New Roman fallback untuk surat -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -182,7 +180,7 @@
                         </div>
 
                         <div class="pt-3">
-                            <button type="button" id="btn-next-1" class="w-full py-3.5 px-5 bg-pmr-600 hover:bg-pmr-700 active:bg-pmr-800 text-white font-bold text-sm rounded-xl shadow-md shadow-pmr-600/20 flex items-center justify-center gap-2 transition cursor-pointer">
+                            <button type="button" id="btn-next-1" onclick="window.nextStep(1)" class="w-full py-3.5 px-5 bg-pmr-600 hover:bg-pmr-700 active:bg-pmr-800 text-white font-bold text-sm rounded-xl shadow-md shadow-pmr-600/20 flex items-center justify-center gap-2 transition cursor-pointer">
                                 <span>Lanjut ke Keterangan Izin</span>
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
@@ -223,13 +221,13 @@
                         </div>
 
                         <div class="pt-3 grid grid-cols-2 gap-3">
-                            <button type="button" id="btn-prev-2" class="py-3 px-4 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm rounded-xl border border-slate-300 flex items-center justify-center gap-1.5 transition cursor-pointer">
+                            <button type="button" id="btn-prev-2" onclick="window.goToStep(1)" class="py-3 px-4 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm rounded-xl border border-slate-300 flex items-center justify-center gap-1.5 transition cursor-pointer">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
                                 </svg>
                                 <span>Kembali</span>
                             </button>
-                            <button type="button" id="btn-next-2" class="py-3 px-4 bg-pmr-600 hover:bg-pmr-700 text-white font-bold text-sm rounded-xl shadow-md shadow-pmr-600/20 flex items-center justify-center gap-1.5 transition cursor-pointer">
+                            <button type="button" id="btn-next-2" onclick="window.nextStep(2)" class="py-3 px-4 bg-pmr-600 hover:bg-pmr-700 text-white font-bold text-sm rounded-xl shadow-md shadow-pmr-600/20 flex items-center justify-center gap-1.5 transition cursor-pointer">
                                 <span>Lanjut TTD</span>
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
@@ -273,7 +271,7 @@
                             </button>
 
                             <div class="grid grid-cols-3 gap-2">
-                                <button type="button" id="btn-prev-3" class="py-2.5 px-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs rounded-xl border border-slate-300 flex items-center justify-center gap-1 transition cursor-pointer">
+                                <button type="button" id="btn-prev-3" onclick="window.goToStep(2)" class="py-2.5 px-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs rounded-xl border border-slate-300 flex items-center justify-center gap-1 transition cursor-pointer">
                                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
                                     </svg>
@@ -301,4 +299,5 @@
 
             <!-- KOLOM KANAN: LIVE PREVIEW SURAT RESMI (7 Kolom di layar besar) -->
             <div class="lg:col-span-7 flex flex-col">
-                <div class="f
+                <div class="flex items-center justify-between mb-3 px-1">
+                    <div class="fle
